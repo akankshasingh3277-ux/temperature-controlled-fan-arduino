@@ -1,5 +1,8 @@
 # temperature controlled fan using Arduino
 
+A fan that changes its speed automatically based on room temperature.
+Built and simulated in Tinkercad Circuits(may 2026).
+
 ## Circuit
 ![Circuit]( circuitdiagram.png.jpg)
 ![Schematic]( schematics.png.jpg)
